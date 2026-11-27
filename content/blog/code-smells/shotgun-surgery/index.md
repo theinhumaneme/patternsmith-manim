@@ -407,7 +407,7 @@ international dates is one edit.
 
 ## The classic opposite: Divergent Change
 
-Shotgun surgery has a famous mirror image, called **Divergent Change**.
+Shotgun surgery has a famous mirror image, called **[Divergent Change](/blog/code-smells/divergent-change/)**.
 
 - With **shotgun surgery**, **one change hits many classes**. Adding Platinum touched four of
   them.

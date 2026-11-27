@@ -459,7 +459,7 @@ exceptions below.
 
 Two other smells look a lot like feature envy, and people mix them up all the time.
 
-**Message Chains** is the long trail of dots itself. Even after our fix, `cost()` still walks
+**[Message Chains](/blog/code-smells/message-chains/)** is the long trail of dots itself. Even after our fix, `cost()` still walks
 from the order, to the customer, to the address:
 
 ```java
@@ -484,7 +484,7 @@ double rate = order.shippingAddress().isRemote() ? 2.0 : 0.5;
 Feature envy asks **which class a method belongs in**. Message chains ask **how far a caller
 has to travel**. You often fix them together, but they're different problems.
 
-**Inappropriate Intimacy** is the third one. Two classes keep reaching into each other's
+**[Inappropriate Intimacy](/blog/code-smells/inappropriate-intimacy/)** is the third one. Two classes keep reaching into each other's
 private details, in both directions: `Order` pokes at `Invoice`'s tax lines while `Invoice`
 rewrites `Order`'s totals. Envy is one method with a crush on another class. Intimacy is two
 classes that are far too close. Typical fixes: Move Method and Move Field until one class owns
@@ -515,7 +515,7 @@ exactly the point.
 - **[Strategy](/blog/patterns/strategy-pattern/).** The Strategy pattern puts pricing rules in
   separate objects so you can swap them at run time. Those strategies read the order's data
   on purpose.
-- **Visitor.** The Visitor pattern does the same, keeping operations outside a class hierarchy
+- **Visitor.** The [Visitor pattern](/blog/patterns/visitor-pattern/) does the same, keeping operations outside a class hierarchy
   so you can add operations without touching every class (the flip side of
   [dynamic dispatch](/blog/fundamentals/dynamic-dispatch/)).
 - **Mappers and serializers.** A mapper that turns an order into a data transfer object reads

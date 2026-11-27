@@ -274,7 +274,7 @@ sequenceDiagram
 
 Each command is a small class that does one thing, and you can test it on its own: run `execute`
 then `undo` on a document and assert it's unchanged. (For commands whose undo is hard to compute,
-an alternative is to store a snapshot of the receiver's state, the Memento pattern; it's simpler but
+an alternative is to store a snapshot of the receiver's state, the [Memento pattern](/blog/patterns/memento-pattern/); it's simpler but
 uses more memory.)
 
 ## The invoker and the history
@@ -377,7 +377,7 @@ flowchart LR
 And the same objects can do more. Put them in a **queue**, to run later. Write them to a **log**,
 and replay them after a crash (that's how many databases and collaborative editors recover). Or
 **send** them to another machine. A macro whose steps all undo correctly undoes correctly as a whole:
-a macro is the Composite pattern applied to commands.
+a macro is the [Composite pattern](/blog/patterns/composite-pattern/) applied to commands.
 
 ## A realistic example: a job queue
 

@@ -179,7 +179,7 @@ interface Device {
 }
 ```
 
-Then, **Replace Conditional with Polymorphism**. Each case moves out of its switch, into its kind's
+Then, **Replace Conditional with Polymorphism** (see [Polymorphism](/blog/fundamentals/polymorphism/)). Each case moves out of its switch, into its kind's
 class. The light's three answers now live together:
 
 ```java

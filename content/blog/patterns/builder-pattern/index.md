@@ -543,7 +543,7 @@ flowchart TD
   class B c4
 ```
 
-| | Factory | Abstract Factory | Builder |
+| | Factory | [Abstract Factory](/blog/patterns/abstract-factory-pattern/) | Builder |
 |---|---|---|---|
 | Question | which kind? | which family? | how? |
 | Calls | one | one per product | many steps + `build()` |

@@ -462,7 +462,7 @@ Think of a **GPS**: you choose "avoid tolls", and it stays that way. That's a st
 
 > **Strategy is chosen. State is lived.**
 
-One more neighbour worth knowing: **Template Method** varies an algorithm's steps through
+One more neighbour worth knowing: **[Template Method](/blog/patterns/template-method-pattern/)** varies an algorithm's steps through
 *inheritance* (subclasses override hooks), while Strategy varies the whole algorithm through
 *composition* (you plug in an object). Strategy can be swapped at run time; Template Method is
 fixed when you pick the subclass.

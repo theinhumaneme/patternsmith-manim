@@ -293,7 +293,7 @@ difference is the interface.
 | Wrapper | Interface in → out | What it adds |
 |---|---|---|
 | Decorator | `ReceiptPrinter` → `ReceiptPrinter` | one more job |
-| Proxy | `ReceiptPrinter` → `ReceiptPrinter` | guards access |
+| [Proxy](/blog/patterns/proxy-pattern/) | `ReceiptPrinter` → `ReceiptPrinter` | guards access |
 | Adapter | `ReceiptPrinter` → `ThermoJet` | nothing: same job |
 
 The other look-alike is the **facade**. A facade puts one new, simpler front on a whole group of

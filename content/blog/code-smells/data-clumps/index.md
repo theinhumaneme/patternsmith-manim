@@ -268,7 +268,7 @@ record Stay(LocalDate checkIn, LocalDate checkOut) {
 
 This is the part people skip. They make a holder with two getters, and stop there. Fowler's point
 is that the interesting work starts when behavior moves into the new object. **A bag of getters is
-only half the fix** (and on its own it becomes another smell, Data Class).
+only half the fix** (and on its own it becomes another smell, [Data Class](/blog/code-smells/data-class/)).
 
 And two values are enough. Fowler notes that replacing even two fields with one object pays off.
 

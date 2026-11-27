@@ -172,7 +172,7 @@ How do you spot a large class? Look for five signals.
 3. **A vague name.** `Manager`, `Processor`, `Helper`, `Utils`. Or a description that needs the
    word *and*: "manages concerts and tickets and mail and posters".
 4. **Many reasons to change.** If ticket rules, email and posters all edit the same class,
-   that's Divergent Change, covered in the
+   that's [Divergent Change](/blog/code-smells/divergent-change/), also covered in the
    [Shotgun Surgery lesson](/blog/code-smells/shotgun-surgery/#the-classic-opposite-divergent-change).
 5. **Heavy tests**, with a long setup and lots of mocks.
 

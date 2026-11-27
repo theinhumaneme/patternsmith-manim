@@ -504,7 +504,7 @@ parent loggers, and exception handling itself (the call stack is searched, frame
 
 ## Chain of Responsibility vs Decorator (and Command)
 
-Chain of Responsibility is often confused with the **Decorator pattern**.
+Chain of Responsibility is often confused with the **[Decorator pattern](/blog/patterns/decorator-pattern/)**.
 Both wrap another object and forward calls to it, so in code they can look alike. Here are Java's
 input streams: a buffered stream, around a zip stream, around a file stream.
 

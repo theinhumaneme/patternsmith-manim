@@ -567,7 +567,7 @@ Once you see this shape, you'll find it everywhere:
 
 ## State vs Strategy
 
-If you know the Strategy pattern, you might be thinking: *wait, isn't this the same
+If you know the [Strategy pattern](/blog/patterns/strategy-pattern/), you might be thinking: *wait, isn't this the same
 thing?* Structurally, yes: both have a context holding a reference to an interface with
 several implementations, and the class diagrams are identical. **The intent is completely
 different**, and the difference is *who changes the behavior*:

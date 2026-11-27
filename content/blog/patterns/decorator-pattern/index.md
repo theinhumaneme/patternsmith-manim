@@ -403,7 +403,7 @@ Three neighbours get confused with decorator.
 **Inheritance.** A subclass changes a whole class, before the program runs. A decorator changes one
 object, while it runs, and it stacks.
 
-**Proxy.** It has exactly the same shape: the same interface, holding the real object. But its job is
+**[Proxy](/blog/patterns/proxy-pattern/).** It has exactly the same shape: the same interface, holding the real object. But its job is
 control: it loads the object lazily, checks permissions, or talks to a remote server. Think of a
 safety cover on a socket: it decides who gets power.
 

@@ -303,7 +303,7 @@ static Enemy create(String kind) {
 }
 ```
 
-An **Abstract Factory** is an object you pass in, and it makes a whole family that matches: the
+An **[Abstract Factory](/blog/patterns/abstract-factory-pattern/)** is an object you pass in, and it makes a whole family that matches: the
 enemy, the ground, and the music for one theme. It's a club's matching kit.
 
 ```java

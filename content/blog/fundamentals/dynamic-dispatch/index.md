@@ -477,7 +477,7 @@ sequenceDiagram
   T-->>C: check(Guitar) prints "guitar check"
 ```
 
-Two hops, so it's called **double dispatch**. It's the trick behind the Visitor pattern.
+Two hops, so it's called **double dispatch**. It's the trick behind the [Visitor pattern](/blog/patterns/visitor-pattern/).
 
 > **The receiver is dynamic. The arguments are static.**
 
